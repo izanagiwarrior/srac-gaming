@@ -1,3 +1,21 @@
+## Ludo actual3D revision — 13 November2026
+
+Same unreleased3.17.2 now replaces flat sprite/CSS pawns with procedural Three.js0.180.0 models, shared geometry, physical lighting/cast shadows, board-matrix projection and raycast/native-button selection. Stable randomized character variants; anime mode/toggle removed. Desktop45degree/mobile40degree camera; shared cells bounded, reduced-motion/visibility/leave cleanup. Self-hosted generated bundle with MIT license; compressed44,958byte WebP fallback only if WebGL unavailable. Build adds pinned dev dependency and reproducible build:ludo-3d; build:cloudflare regenerates it.
+
+Private synthetic WebGL preview confirmed home models/shadows, pawn/target and capture state changes, alternate camera and320px fit; no observed console errors. No full match/automated/production/hardware-loss proof. See docs/LUDO-PRESENTATION.md. This supersedes older optional-anime/CSS-only drafts below. Cloud last-recorded3.17.1 and Git HEADbd008c4 unchanged; **no commit/push/deploy authorized or performed**. Local3.17.2 remains pending; preserve active cloud players.
+
+## Ludo3.17.2 camera clarification — 13 November2026
+
+The user clarified an elevated diagonal camera using a reference image. Same unreleased3.17.2 now uses actual CSS perspective (desktop32degree tilt/12degree diagonal; mobile27/9), standing counter-tilted little-person pawns and one shared board coordinate plane for real pawns, focus/hover targets and movement/capture overlays. Active overlays reattach across view redraws. No anime photo. The earlier top-down screenshot/alignment measurements describe the previous draft; the centered underlying home coordinates are retained.
+
+Syntax and13game build passed. Private visual fixture: capture movers stay on the board and survive redraw; focus marker follows the tilted plane;390Dark and320Light fit viewport with projected board inside. No automated/full-match/production tests. See docs/LUDO-PRESENTATION.md. Cloud remains untouched at last-recorded3.17.1; **no commit/push/deploy**. All3.17.2 changes remain pending publication; explicitly preserve active cloud games.
+
+## Pending local3.17.2 — Ludo presentation (13 November2026)
+
+User requested Ludo visual/dice/pawn/safe-star/anime improvements and explicitly prohibited cloud deployment while players are active. Candidate **3.17.2 /2026-11-13-ludo-animation-1** is prepared in canonical staging: persistent public lastRoll metadata, clearer pips/numbers above board and at actions, roll/move/capture/home/victory effects, little-person pawns, legal destination preview on hover/focus, protected-star badge/float, white/player-color board, centered home sockets/molded3D toy styling and optional off-by-default anime pawn characters. The user cancelled the anime photo; no portrait/new raster assets are shipped; private fixtures excluded. No rules/randomness/scoring/auth/storage-identity changes; other games retain their existing renderers.
+
+Source syntax and13-game build passed. Private synthetic browser fixture reviewed320/390/default widths, Dark/Light, die6/pips/roll, focus target/safe star, capture/finish and reduced-motion examples. All16home anchors match socket centers within0.02CSS px on desktop/0.008px at320px Light. No automated/full-match/production-room test. See docs/LUDO-PRESENTATION.md for exact behavior, cleanup and limits. Cloud remains last-recorded3.17.1; no cloud actions, restart, commit or push. **Pending Git and cloud publication; requires new explicit instructions.**
+
 ## Pending local 3.17.0 — Dam, Ular Tangga, Empat Berturut (3 November 2026)
 
 User asked for three new games (Dam, Ular Tangga, and one of my choice — Empat Berturut/Connect Four). Local candidate **3.17.0 / `2026-11-03-three-games-1`** on branch `feature/dam-ular-tangga-game3`, thirteen games total. Authoritative engines, shared party server/client, Node + Workers registration, leaderboard/account/admin names, hub cards (alphabetical, 4×3) and CSS-only boards. Rules, bot policy, scoring and limits: [NEW-GAMES.md](NEW-GAMES.md). No new dependency, asset, actor or migration.

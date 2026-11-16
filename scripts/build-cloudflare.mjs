@@ -2,6 +2,7 @@ import {build} from 'esbuild';
 import {readFile,mkdir,cp,writeFile,readdir,rm,stat} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+await import('./build-ludo-3d.mjs');
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const out=path.join(root,'dist/cloudflare'),assets=path.join(out,'public');
 const source=await readFile(path.join(root,'server.js'),'utf8');

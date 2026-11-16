@@ -18,7 +18,7 @@ const {createReversiServer}=require('./games/reversi/server');
 const {createDamServer}=require('./games/dam/server');
 const {createTanggaServer}=require('./games/tangga/server');
 const {createEmpatServer}=require('./games/empat/server');
-const VERSION = '2026-11-03-card-art-1';
+const VERSION = '2026-11-13-ludo-animation-1';
 const {installRoomService}=require('./games/shared/room-service');
 
 function createHub(options = {}) {
@@ -45,6 +45,10 @@ function createHub(options = {}) {
   const assets = new Map([
     ['/strategy-ui.js',['public/strategy-ui.js','application/javascript; charset=utf-8']],
     ['/card-art.js',['public/card-art.js','application/javascript; charset=utf-8']],
+    ['/ludo-toy-atlas-v1.webp',['public/ludo-toy-atlas-v1.webp','image/webp']],
+    ['/ludo-3d.js',['public/ludo-3d.js','application/javascript; charset=utf-8']],
+    ['/ludo-ui.js',['public/ludo-ui.js','application/javascript; charset=utf-8']],
+    ['/ludo-ui.css',['public/ludo-ui.css','text/css; charset=utf-8']],
     ['/party-client.js',['public/party-client.js','application/javascript; charset=utf-8']],
     ['/party.css',['public/party.css','text/css; charset=utf-8']],
     ['/player-titles.js',['public/player-titles.js','application/javascript; charset=utf-8']],
