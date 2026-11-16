@@ -1,6 +1,6 @@
 # Ludo presentation refresh
 
-Pending local **3.17.2 / 2026-11-13-ludo-animation-1**, 13 November 2026. No commit, push or Cloudflare deployment is authorized; preserve active games. This document supersedes the earlier CSS/sprite-only and optional-anime drafts.
+Released **3.17.2 / 2026-11-13-ludo-animation-1** on16November2026 after explicit push/deploy authorization. Deployment94e85647-abb9-4988-8d39-ce4be7a32597. This document supersedes the earlier CSS/sprite-only and optional-anime drafts. Future publication requires a new instruction.
 
 ## Presentation
 
@@ -26,3 +26,7 @@ Install locked dependencies with `npm ci`. `npm run build:ludo-3d` regenerates t
 Changed JavaScript syntax and13-game Cloudflare build checked. A private synthetic browser fixture rendered actual WebGL models/cast shadows, different camera angles, home positions, pawn selection/target and movement/capture state changes. At320px document width stayed320px with one real canvas and no anime control. Default-size home view and earlier Dark/Light views reviewed; no browser warning/error observed in the final preview. Viewport override restored. Private preview3064 is loopback only and does not connect to game rooms/accounts/cloud.
 
 Earlier presentation review covered dice pips, focus/safe markers, capture/finish and reduced-motion examples. Those are bounded synthetic authoring checks, not automated regression, a full played match, production-room verification, cross-device GPU/performance coverage or exhaustive timing proof. Context-loss fallback and stacked-pawn offsets have source guards, not comprehensive hardware-failure validation. Private review pages/scripts, generated masters, runtime data and screenshot evidence are excluded from canonical production assets. No cloud request/restart/push/deployment was performed.
+
+## Release verification — 16 November2026
+
+Canonical build/syntax/whitespace and Wrangler dry-run passed157assets/434.13KiB Worker/gzip121.10KiB. Public health confirms newbuild/13games; six changed assets match build byte-for-byte, hub/Ludo/Mahjong/Poker/account-me returned200. Source4fb10a7 pushed to personal remote and independently matched. No production gameplay or room/account changes were made. Existing bindings/migrations/secrets preserved.

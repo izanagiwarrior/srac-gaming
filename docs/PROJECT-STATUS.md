@@ -1,3 +1,9 @@
+## Released3.17.2 — 16 November2026
+
+User authorized “push & deploy”. Ludo3D presentation is live at https://srac-gaming.faiz-triputra.workers.dev/ , build2026-11-13-ludo-animation-1, deployment94e85647-abb9-4988-8d39-ce4be7a32597. Source4fb10a7ece072671ea12de69157ed3a13dbe9e26 pushed through personal GitHub Desktop izanagiwarrior; remote main independently matched. Includes all pending3.17.2: volumetric randomized human pawns/no anime mode, elevated board/shadows, dice/result, motion/capture/finish/target and safe markers. See docs/LUDO-PRESENTATION.md. Earlier Pending3.17.2 notes are superseded.
+
+Canonical syntax/whitespace/build and Wrangler dry-run passed157assets/434.13KiB Worker/gzip121.10KiB. Cloud health confirms newbuild/13games; six changed assets verified against build and representative public entries checked. No production room/account gameplay or mutations, automated/full-match/hardware-fault proof. Existing storage actors/bindings/migrations/secrets/billing and legacy Node preserved; local fixtures excluded. Current release docs are included under this authorization. Future code/push/deploy needs a new request. Private receipt work/ludo-release-20261116/RELEASE-STATE.json.
+
 ## Ludo actual3D revision — 13 November2026
 
 Same unreleased3.17.2 now replaces flat sprite/CSS pawns with procedural Three.js0.180.0 models, shared geometry, physical lighting/cast shadows, board-matrix projection and raycast/native-button selection. Stable randomized character variants; anime mode/toggle removed. Desktop45degree/mobile40degree camera; shared cells bounded, reduced-motion/visibility/leave cleanup. Self-hosted generated bundle with MIT license; compressed44,958byte WebP fallback only if WebGL unavailable. Build adds pinned dev dependency and reproducible build:ludo-3d; build:cloudflare regenerates it.

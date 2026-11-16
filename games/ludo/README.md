@@ -6,6 +6,6 @@ Payout is a house point measure, not cash handling: each loser−10, winner+10pe
 
 Shared party-server and room-service provide the same account/rewards/admin, chat/emotes, invite, lock, spectator queue, host dissolve, private saved state and15second disconnect grace as existing games. No engine or rule change to the original six games. CSS grid board with locally bundled 3D pawn rendering and a compressed fallback atlas. See ../../docs/UNO-LUDO.md.
 
-## Pending presentation refresh
+## Presentation refresh3.17.2
 
-Local3.17.2 adds persistent dice results, actual3D little-person pawns with stable randomized looks, movement/capture/finish effects, safe-star markers and destination previews. No anime option. Home sockets stay centered; lighting/cast shadows and an elevated camera give real volume. Rules are unchanged. See [presentation and validation scope](../../docs/LUDO-PRESENTATION.md). Publication remains pending explicit permission.
+Version3.17.2 adds persistent dice results, actual3D little-person pawns with stable randomized looks, movement/capture/finish effects, safe-star markers and destination previews. No anime option. Home sockets stay centered; lighting/cast shadows and an elevated camera give real volume. Rules are unchanged. See [presentation and validation scope](../../docs/LUDO-PRESENTATION.md). Released16November2026 after explicit push/deploy authorization.
